@@ -1,0 +1,30 @@
+# Positive controls for program M (control16.py seed t 6 prefix; checkctl.py). searchM = first version; searchM3 = with TYPES.
+N 83 t 3 E 8 S0 32
+M: solutions 1
+ctl/c_t3_s1.M.out solutions 1 images of planted set 1
+N 82 t 3 E 8 S0 31
+M: solutions 1
+ctl/c_t3_s2.M.out solutions 1 images of planted set 1
+N 103 t 4 E 8 S0 35
+M: solutions 1
+ctl/c_t4_s1.M.out solutions 1 images of planted set 1
+N 102 t 4 E 9 S0 34
+M: solutions 1
+ctl/c_t4_s2.M.out solutions 1 images of planted set 1
+M with TYPES from the planted set (66 types): solutions 1
+ctl/c_t3_s1.M3.out solutions 1 images of planted set 1
+M with TYPES from the planted set (81 types): solutions 1
+ctl/c_t4_s2.M3.out solutions 1 images of planted set 1
+M with one type removed (ctl/c_t3_s1): solutions 0
+
+# final searchM.c (order: directions in B with >1 candidate first; options HOM, SURV, TYPES)
+ctl/c_t3_s1 final M: solutions 1
+ctl/c_t3_s1.M5.out solutions 1 images of planted set 1
+ctl/c_t3_s2 final M: solutions 1
+ctl/c_t3_s2.M5.out solutions 1 images of planted set 1
+ctl/c_t4_s1 final M: solutions 1
+ctl/c_t4_s1.M5.out solutions 1 images of planted set 1
+ctl/c_t4_s2 final M: solutions 1
+ctl/c_t4_s2.M5.out solutions 1 images of planted set 1
+ctl/c_t3_s2 final M, HOM=1: solutions 256
+ctl/c_t3_s2.M5h.out solutions 256 images of planted set 256

@@ -1,0 +1,4 @@
+runs/n77_E8conc_c1_a0 L solutions 0 2045s
+runs/n77_E8conc_c2_a0 L solutions 0 3063s
+runs/n77_E8conc_c3_a0 L solutions 0 3671s
+./runLc.sh: 11: Syntax error: ")" unexpected

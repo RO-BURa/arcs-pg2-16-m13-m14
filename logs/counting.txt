@@ -1,0 +1,106 @@
+# count16.py (DP) and countcheck.c (explicit multisets). Lists for (4,77) are the D=25 lists, stored as p3_60_E*.txt (same D).
+== t=4 N=74 E=6
+q=16 t=4 N=74 E=6: |A|=64, directions in B 10, outside 7, need sum P = 4032
+ in-B profiles (P,H): [(192, 4), (232, 9), (240, 7)]
+ outside profiles (P,H): [(192, 4)]
+ combinations with sum P = target: 0, surviving Bonferroni: 0
+RESULT: excluded
+q=16 t=4 N=74 E=6 |A|=64 patterns 69 profiles B 3 X 1: multisets with pair sum 4032: 0, surviving Bonferroni: 0
+== t=4 N=75 E=6
+q=16 t=4 N=75 E=6: |A|=65, directions in B 10, outside 7, need sum P = 4160
+ in-B profiles (P,H): [(200, 5), (238, 9), (242, 9), (246, 7), (254, 8)]
+ outside profiles (P,H): [(200, 5)]
+ combinations with sum P = target: 0, surviving Bonferroni: 0
+RESULT: excluded
+q=16 t=4 N=75 E=6 |A|=65 patterns 1056 profiles B 5 X 1: multisets with pair sum 4160: 0, surviving Bonferroni: 0
+== t=4 N=75 E=7
+q=16 t=4 N=75 E=7: |A|=64, directions in B 11, outside 6, need sum P = 4032
+ in-B profiles (P,H): [(192, 4), (232, 9), (240, 7)]
+ outside profiles (P,H): [(192, 4)]
+ combinations with sum P = target: 0, surviving Bonferroni: 0
+RESULT: excluded
+q=16 t=4 N=75 E=7 |A|=64 patterns 69 profiles B 3 X 1: multisets with pair sum 4032: 0, surviving Bonferroni: 0
+== t=4 N=76 E=6
+q=16 t=4 N=76 E=6: |A|=66, directions in B 10, outside 7, need sum P = 4290
+ in-B profiles (P,H): [(208, 5), (210, 6), (244, 9), (246, 9), (248, 9), (252, 7), (252, 9), (254, 7), (254, 9), (260, 8), (268, 8), (270, 9)]
+ outside profiles (P,H): [(208, 5), (210, 6)]
+ combinations with sum P = target: 0, surviving Bonferroni: 0
+RESULT: excluded
+q=16 t=4 N=76 E=6 |A|=66 patterns 8616 profiles B 12 X 2: multisets with pair sum 4290: 0, surviving Bonferroni: 0
+== t=4 N=76 E=7
+q=16 t=4 N=76 E=7: |A|=65, directions in B 11, outside 6, need sum P = 4160
+ in-B profiles (P,H): [(200, 5), (238, 9), (242, 9), (246, 7), (250, 10), (254, 8)]
+ outside profiles (P,H): [(200, 5)]
+ combinations with sum P = target: 0, surviving Bonferroni: 0
+RESULT: excluded
+q=16 t=4 N=76 E=7 |A|=65 patterns 1104 profiles B 6 X 1: multisets with pair sum 4160: 0, surviving Bonferroni: 0
+== t=4 N=76 E=8
+q=16 t=4 N=76 E=8: |A|=64, directions in B 12, outside 5, need sum P = 4032
+ in-B profiles (P,H): [(192, 4), (208, 5), (232, 9), (240, 7), (304, 11)]
+ outside profiles (P,H): [(192, 4)]
+ combinations with sum P = target: 14, surviving Bonferroni: 14
+RESULT: 14 survive
+q=16 t=4 N=76 E=8 |A|=64 patterns 339 profiles B 5 X 1: multisets with pair sum 4032: 14, surviving Bonferroni: 14
+== t=3 N=59 E=5
+q=16 t=3 N=59 E=5: |A|=51, directions in B 8, outside 9, need sum P = 2550
+ in-B profiles (P,H): [(114, 4), (116, 5), (120, 6), (156, 6), (158, 6), (162, 6), (164, 7), (166, 7), (172, 7), (180, 7)]
+ outside profiles (P,H): [(114, 4), (116, 5), (120, 6)]
+ combinations with sum P = target: 0, surviving Bonferroni: 0
+RESULT: excluded
+q=16 t=3 N=59 E=5 |A|=51 patterns 15856 profiles B 10 X 3: multisets with pair sum 2550: 0, surviving Bonferroni: 0
+== t=3 N=59 E=6
+q=16 t=3 N=59 E=6: |A|=50, directions in B 9, outside 8, need sum P = 2450
+ in-B profiles (P,H): [(108, 4), (110, 5), (144, 8), (146, 8), (148, 8), (152, 6), (152, 8), (154, 6), (154, 8), (160, 7), (168, 7), (170, 8)]
+ outside profiles (P,H): [(108, 4), (110, 5)]
+ combinations with sum P = target: 0, surviving Bonferroni: 0
+RESULT: excluded
+q=16 t=3 N=59 E=6 |A|=50 patterns 8616 profiles B 12 X 2: multisets with pair sum 2450: 0, surviving Bonferroni: 0
+== t=3 N=59 E=7
+q=16 t=3 N=59 E=7: |A|=49, directions in B 10, outside 7, need sum P = 2352
+ in-B profiles (P,H): [(102, 4), (140, 8), (144, 8), (148, 6), (152, 9), (156, 7)]
+ outside profiles (P,H): [(102, 4)]
+ combinations with sum P = target: 0, surviving Bonferroni: 0
+RESULT: excluded
+q=16 t=3 N=59 E=7 |A|=49 patterns 1104 profiles B 6 X 1: multisets with pair sum 2352: 0, surviving Bonferroni: 0
+== t=3 N=59 E=8
+q=16 t=3 N=59 E=8: |A|=48, directions in B 11, outside 6, need sum P = 2256
+ in-B profiles (P,H): [(96, 3), (112, 4), (136, 8), (144, 6), (208, 10)]
+ outside profiles (P,H): [(96, 3)]
+ combinations with sum P = target: 14, surviving Bonferroni: 14
+RESULT: 14 survive
+q=16 t=3 N=59 E=8 |A|=48 patterns 339 profiles B 5 X 1: multisets with pair sum 2256: 14, surviving Bonferroni: 14
+== t=4 N=77 E=5
+q=16 t=4 N=77 E=5: |A|=68, directions in B 9, outside 8, need sum P = 4556
+ in-B profiles (P,H): [(224, 5), (226, 6), (228, 6), (230, 7), (236, 8), (252, 7), (264, 7), (266, 7), (268, 7), (270, 7), (272, 8), (274, 8), (276, 7), (278, 8), (280, 8), (282, 8), (288, 8), (296, 8)]
+ outside profiles (P,H): [(224, 5), (226, 6), (228, 6), (230, 7), (236, 8)]
+ combinations with sum P = target: 0, surviving Bonferroni: 0
+RESULT: excluded
+q=16 t=4 N=77 E=5 |A|=68 patterns 70924 profiles B 18 X 5: multisets with pair sum 4556: 0, surviving Bonferroni: 0
+== t=4 N=77 E=6
+q=16 t=4 N=77 E=6: |A|=67, directions in B 10, outside 7, need sum P = 4422
+ in-B profiles (P,H): [(216, 5), (218, 6), (222, 7), (250, 9), (252, 9), (254, 9), (256, 9), (258, 7), (258, 9), (260, 7), (260, 9), (262, 9), (264, 7), (264, 9), (266, 8), (268, 8), (268, 9), (274, 8), (276, 9), (282, 8), (284, 9)]
+ outside profiles (P,H): [(216, 5), (218, 6), (222, 7)]
+ combinations with sum P = target: 0, surviving Bonferroni: 0
+RESULT: excluded
+q=16 t=4 N=77 E=6 |A|=67 patterns 49696 profiles B 21 X 3: multisets with pair sum 4422: 0, surviving Bonferroni: 0
+== t=4 N=77 E=7
+q=16 t=4 N=77 E=7: |A|=66, directions in B 11, outside 6, need sum P = 4290
+ in-B profiles (P,H): [(208, 5), (210, 6), (244, 9), (246, 9), (248, 9), (252, 7), (252, 9), (254, 7), (254, 9), (256, 10), (260, 8), (260, 10), (268, 8), (270, 9)]
+ outside profiles (P,H): [(208, 5), (210, 6)]
+ combinations with sum P = target: 0, surviving Bonferroni: 0
+RESULT: excluded
+q=16 t=4 N=77 E=7 |A|=66 patterns 9336 profiles B 14 X 2: multisets with pair sum 4290: 0, surviving Bonferroni: 0
+== t=4 N=77 E=8
+q=16 t=4 N=77 E=8: |A|=65, directions in B 12, outside 5, need sum P = 4160
+ in-B profiles (P,H): [(200, 5), (214, 5), (218, 6), (238, 9), (242, 9), (246, 7), (250, 10), (254, 8), (310, 11)]
+ outside profiles (P,H): [(200, 5)]
+ combinations with sum P = target: 187, surviving Bonferroni: 187
+RESULT: 187 survive
+q=16 t=4 N=77 E=8 |A|=65 patterns 5184 profiles B 9 X 1: multisets with pair sum 4160: 187, surviving Bonferroni: 187
+== t=4 N=77 E=9
+q=16 t=4 N=77 E=9: |A|=64, directions in B 13, outside 4, need sum P = 4032
+ in-B profiles (P,H): [(192, 4), (208, 5), (232, 9), (240, 7), (304, 11)]
+ outside profiles (P,H): [(192, 4)]
+ combinations with sum P = target: 19, surviving Bonferroni: 19
+RESULT: 19 survive
+q=16 t=4 N=77 E=9 |A|=64 patterns 339 profiles B 5 X 1: multisets with pair sum 4032: 19, surviving Bonferroni: 19

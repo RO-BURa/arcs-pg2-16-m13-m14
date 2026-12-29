@@ -1,0 +1,8 @@
+ext [0, 1, 2, 3, 4] sets per direction 78 sizes [6, 8] span dim (with constant) 17
+dual hyperoval representatives 2058 surviving the mod 4 test 0 []
+ext [0, 1, 2, 3, 8] sets per direction 78 sizes [6, 8] span dim (with constant) 17
+dual hyperoval representatives 2058 surviving the mod 4 test 0 []
+ext [0, 1, 2, 3, 16] sets per direction 78 sizes [6, 8] span dim (with constant) 17
+dual hyperoval representatives 2058 surviving the mod 4 test 0 []
+ext [0, 1, 2, 10, 13] sets per direction 78 sizes [6, 8] span dim (with constant) 17
+dual hyperoval representatives 2058 surviving the mod 4 test 0 []
